@@ -1,6 +1,8 @@
 # MyCleanMap
 
-MyCleanMap is a one-page React + Vite app that generates evidence-based cleanup leads near a submitted U.S. address. Pins are grounded in OpenStreetMap places; Tavily and OpenAI can enrich/rank those candidates, but the app keeps a deterministic fallback so it can still run without AI.
+MyCleanMap is a one-page React + Vite app that generates evidence-based cleanup leads near a submitted address. Pins are grounded in OpenStreetMap places; Tavily and OpenAI can enrich/rank those candidates, but the app keeps a deterministic fallback so it can still run without AI.
+
+Live site: https://mycleanmap.netlify.app
 
 ## Local Setup
 
